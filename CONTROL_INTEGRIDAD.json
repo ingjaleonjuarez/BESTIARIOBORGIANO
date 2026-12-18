@@ -1,0 +1,32 @@
+{
+  "version": "BES-10",
+  "status": "candidato; pendiente validación física",
+  "base": {
+    "version": "BES-09",
+    "sha256": "8b35cdbbc29b6793b084867ae78b6acff1f3a6e620e7382b918c16c26caf5c92"
+  },
+  "index": {
+    "bytes": 529795,
+    "sha256": "b8b126d6d5fd76a15cd275a000086ed6b6d886d3d7a3f37f9b6a5c909cf9b57f"
+  },
+  "tests": {
+    "syntax": "PASS",
+    "model_catalog_geographic_engine_byte_identity": "PASS",
+    "14_points_qr_roundtrip_exact_float64": "PASS",
+    "zbar_decode_717_chars_105_modules_at_904_and_452px": "PASS",
+    "zbar_decode_1056_chars_121_modules": "PASS",
+    "reject_corrupt_crc_and_unsafe_scenario": "PASS",
+    "teacher_qr_invalidates_on_title_change": "PASS",
+    "student_full_20_captures_and_restore": "PASS",
+    "same_qr_preserves_game": "PASS",
+    "different_qr_asks_confirmation": "PASS",
+    "real_gps_permission_only_after_explicit_action": "PASS (mock)",
+    "unsafe_gps_blocked": "PASS (mock)",
+    "real_capture_and_camera_shutdown": "PASS (mock)",
+    "oversize_34_points_json_fallback": "PASS",
+    "actual_camera_scanner_and_gps": "PENDING",
+    "live_browser_layout": "PENDING"
+  },
+  "contains_real_school_coordinates": false,
+  "qr_library": "QRCode for JavaScript (MIT), Kazuhiko Arase, vendored from qrcode-terminal 0.12.0"
+}
